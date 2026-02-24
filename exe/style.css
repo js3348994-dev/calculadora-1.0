@@ -1,0 +1,227 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+    box-sizing: border-box;
+    height: 100%;
+}
+*,*::before,*::after{
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+body{
+    align-items: center;
+    display: flex;
+    font-family: 'Courier New', Courier, monospace;
+    font-display: swap;
+    height: inherit;
+    justify-content: center;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 2500px auto;
+    background-image: url(https://s2-techtudo.glbimg.com/15xQ4Yuki5ofQbhfnP7ZJxfBnAM=/0x0:1200x675/984x0/smart/filters:strip_icc/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2022/C/R/1MBd3lSK6bytY7m1NXnw/xbox-bethesda-showcase-o-que-esperar-minecraft-estrategia.jpg) ;
+}
+
+.wrapper{
+    backdrop-filter: blur(5.5px);
+    -webkit-backdrop-fiulter: blur(5.5px);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.487);
+    color: black;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    background: rgba(169, 169, 169, 0.474);
+    border: 1px solid rgba(169, 169, 169, 0.431);
+    flex-basis: 400px;
+    height: 540px;
+    padding: 20px 35px;
+
+
+}
+.screen{
+    backdrop-filter: blur(5.5px);
+    -webkit-backdrop-filter: blur(5.5px);
+    background: #ffffff72;
+    border: 1px solid rgba(0, 0, 0, 0.412);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    font-size: 35px;
+    overflow: auto;
+    text-align: right;
+    padding: 20px;
+    width: 326px;
+
+}
+.calc-button{
+    backdrop-filter: blur(5.5px);
+    -webkit-backdrop-filter: blur(5.5px);
+    background: #ffffff4c;
+    border-radius: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.279);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.187);
+    flex-basis: 20%;
+    height: 65px;
+    font-size: 24px;
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+}
+.calc-button:last-child{
+    backdrop-filter: blur(5.5px);
+    -webkit-backdrop-filter: blur(5.5px);
+    background: #ffffff63;
+    border-radius: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.279);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.187);
+    background: red;
+    color: #ffff;
+
+}
+.calc-button:last-child:hover{
+    background: inherit;
+    color: inherit;
+}
+.calc-button:hover{
+    background: inherit;
+}
+.calc-button:active{
+    background: yellow;
+}
+.double{
+    flex-basis: 47%;
+}
+
+.triple{
+    flex-basis: 73%;
+}
+
+    
+    .calc-button-row{
+        display: flex;
+        justify-content: space-between;
+        margin: 5% 0;
+    }
+
+@media (max-width: 1000px) {
+  body {
+    font-size: 14px;
+    justify-content: center;
+    background-image: url(https://s2-techtudo.glbimg.com/15xQ4Yuki5ofQbhfnP7ZJxfBnAM=/0x0:1200x675/984x0/smart/filters:strip_icc/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2022/C/R/1MBd3lSK6bytY7m1NXnw/xbox-bethesda-showcase-o-que-esperar-minecraft-estrategia.jpg) ;
+    background-repeat: no-repeat;
+    background-size: 2000px;
+    background-position: center;
+
+    }
+    .wrapper{
+        width: 100%;
+        height: 100%;
+        border-radius: 0px;
+        align-items: center;
+        position: absolute;
+        background: none;
+        border: none;
+        overflow: hidden;
+    }
+    
+    .screen{
+        background: transparent;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        border: none;
+        box-shadow: none;
+        color: #fff;
+        height: 30%;
+        align-items: center;
+        display: flex;
+        justify-content: end;
+        width: 100%;
+    }
+    *{
+        font-family: "Oswald", sans-serif;
+    }
+    .calc-buttons{
+        bottom:0;
+        position: absolute;
+        left: 0;
+        right: 0;
+        width: 95%;
+        height: 450px;
+        margin: auto;
+        font-family: "Oswald", sans-serif;
+        
+
+    }
+    .calc-button{
+        flex-basis: 20%;
+        height: 70px;
+        border-radius: 100px;
+        background: #ffffff58;
+        box-shadow: 2px 2px 8px #00000062;
+        border: none;
+        font-family: "Oswald", sans-serif;
+    }
+
+    .calc-button-row{
+    display: flex;
+    justify-content: space-between;
+    margin: 3% 0;
+    }
+    .calc-button:hover{
+        background: #ffffff58;
+        box-shadow: 4px 4px 10px #00000062;
+    
+}
+.calc-button:last-child:hover{
+    background: rgb(75, 37, 37);
+    color: #fff;
+}
+.double{
+    flex-basis: 45%;
+}
+
+.triple{
+    flex-basis: 75%;
+}
+.calc-button:last-child{
+    background: rgba(169, 169, 169, 0.771);
+
+}
+
+}
+@media (max-height: 500px) {  
+    
+    .calc-button-row{
+        display: flex;
+        justify-content: space-between;
+        margin: .3% 0;
+    }
+    .calc-button{
+        flex-basis: 30%;
+        height: 40px;
+        margin: 0;
+        border-radius: 100px;
+
+    }
+    .double{
+        flex-basis: 60%;
+    }
+
+    .triple{
+        flex-basis: 90%;
+    }
+    .calc-buttons{
+        height: 62%;
+        width: 95%;
+        
+        
+    }
+.calc-button:hover{
+    background: rgba(169, 169, 169, 0.357);
+}
+.calc-button:last-child:hover{
+    background: rgb(57, 53, 53);
+    color: #fff;
+}
+
+}
